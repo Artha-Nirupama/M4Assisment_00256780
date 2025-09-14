@@ -1,0 +1,25 @@
+#Myimg {
+  background-image: url('https://burst.shopifycdn.com/photos/bearded-young-man.jpg?width=1000&format=pjpg&exif=0&iptc=0');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 650px;
+  width: 100%;
+  position: relative; 
+}
+
+.fsize{
+    font-size: 7em;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.glasses {
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 600px; 
+}
